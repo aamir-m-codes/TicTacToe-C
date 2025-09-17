@@ -30,6 +30,7 @@ In this game two user play against each other with a user-friendly interface.
 ```
 TicTacToe-C/
 │── main.c # Source code
+│── Board.jpg # Preview Screenshot
 │── README.md # Project documentation
 │── LICENSE # Open-source license (MIT recommended)
 ```
